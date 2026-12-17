@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+# Añade aquí un sitemap.xml cuando el dominio definitivo esté configurado.

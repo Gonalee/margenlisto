@@ -1,0 +1,38 @@
+MARGENLISTO — TAREAS ANTES DE LA PUBLICACIÓN Y MONETIZACIÓN
+==========================================================
+
+1) PERSONALIZAR IDENTIDAD
+- Sustituir TU-DOMINIO-AQUI en canonical y SITEMAP-PLANTILLA.xml por el dominio definitivo.
+- Confirmar el nombre comercial y los datos reales del titular.
+- Añadir correo de contacto y páginas legales revisadas según la situación real del titular.
+
+2) PUBLICACIÓN
+- Crear un repositorio público en GitHub con estos archivos en la raíz.
+- Activar Settings > Pages > Deploy from a branch > main > /(root).
+- Comprobar que index.html y las cuatro guías cargan en móvil y escritorio.
+- Activar el sitemap (renombrar la plantilla a sitemap.xml tras sustituir el dominio) y registrar la web en Google Search Console.
+
+3) PRIVACIDAD
+- Esta versión no integra analítica, píxeles publicitarios ni redes de publicidad.
+- El registro guarda los datos introducidos en el localStorage del navegador del visitante. No hay servidor ni sincronización.
+- Antes de añadir cookies o rastreadores no necesarios, prepara política de cookies y consentimiento válido conforme a la normativa aplicable.
+- Completa aviso legal y política de privacidad con datos auténticos. No publiques marcadores de posición.
+
+4) MONETIZACIÓN
+- No hay ingresos pasivos automáticos ni monetización garantizada.
+- Solicita programas de afiliación o publicidad después de tener contenido original, web estable, identidad legal y tráfico legítimo.
+- Añade enlaces afiliados solo tras aprobación y etiquétalos claramente como enlaces de afiliado.
+- No insertes anuncios de prueba propios, no hagas clic en tus propios anuncios y no compres tráfico artificial.
+- No anuncies descuentos, productos o tarifas que no estén comprobados.
+
+5) DATOS DE PLATAFORMAS
+- El comparador parte de comisión de venta del vendedor del 0% para perfiles estándar según las páginas oficiales consultadas, pero sus campos son editables.
+- Vinted informa que no aplica una tasa de venta al vendedor; el comprador paga el envío.
+- Wallapop informa que los costes de Wallapop Envíos corren a cargo del comprador, excepto determinados costes opcionales de recogida a domicilio con SEUR que pueden descontarse al vendedor.
+- Fuentes y condiciones consultadas el 17-12-2026. Revisa el desglose de la operación y la ayuda oficial antes de cada venta; las condiciones pueden cambiar.
+
+LIMITACIONES TÉCNICAS
+- Web estática, sin login, base de datos central ni panel de administración.
+- Las oportunidades no se rastrean automáticamente en marketplaces: el visitante introduce los datos.
+- El historial es local al navegador y debe exportarse para respaldo.
+- Las cifras son estimaciones; no incluyen automáticamente impuestos, devoluciones ni costes no declarados.

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Sustituye https://TU-DOMINIO-AQUI/ por el dominio definitivo y guarda este archivo como sitemap.xml -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+ <url><loc>https://TU-DOMINIO-AQUI/</loc></url>
+ <url><loc>https://TU-DOMINIO-AQUI/guia-calcular-beneficio.html</loc></url>
+ <url><loc>https://TU-DOMINIO-AQUI/guia-precio-maximo-compra.html</loc></url>
+ <url><loc>https://TU-DOMINIO-AQUI/guia-vinted-wallapop.html</loc></url>
+ <url><loc>https://TU-DOMINIO-AQUI/guia-comprar-con-seguridad.html</loc></url>
+</urlset>
